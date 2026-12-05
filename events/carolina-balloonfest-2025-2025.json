@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "8c04d1c4-09d7-47d8-a49f-55df36eef492",
+      "task_id": "528717de-13c0-4892-ad9b-193bc275779b",
       "task_number": 1,
       "task_type": "Fly In",
       "results": [
@@ -301,7 +301,7 @@
       ]
     },
     {
-      "task_id": "135abb08-50be-49ee-862f-7d52090bf14e",
+      "task_id": "713ffbd2-56c6-4bb2-9b85-e9e8cf7123b9",
       "task_number": 2,
       "task_type": "Maximum Distance",
       "results": [
@@ -310,6 +310,24 @@
           "position": 1,
           "no_result": false,
           "raw_points": 1000.0
+        },
+        {
+          "pilot_id": "2aca14eb-76bd-433b-adb7-b930665780c4",
+          "position": 47,
+          "no_result": false,
+          "raw_points": null
+        },
+        {
+          "pilot_id": "a4f6379a-9fa2-4682-9e11-2afdf1634e5e",
+          "position": 47,
+          "no_result": false,
+          "raw_points": null
+        },
+        {
+          "pilot_id": "cf3df1e0-a829-493d-83ec-f9c8aa0e9016",
+          "position": 47,
+          "no_result": false,
+          "raw_points": null
         },
         {
           "pilot_id": "a7fa1cf1-0fd9-49c2-a031-54f81dca25e1",
@@ -366,31 +384,13 @@
           "raw_points": null
         },
         {
-          "pilot_id": "1d1d63ba-340a-417f-90f8-87b7632ef50d",
-          "position": 47,
-          "no_result": false,
-          "raw_points": null
-        },
-        {
-          "pilot_id": "2aca14eb-76bd-433b-adb7-b930665780c4",
-          "position": 47,
-          "no_result": false,
-          "raw_points": null
-        },
-        {
-          "pilot_id": "a4f6379a-9fa2-4682-9e11-2afdf1634e5e",
-          "position": 47,
-          "no_result": false,
-          "raw_points": null
-        },
-        {
-          "pilot_id": "cf3df1e0-a829-493d-83ec-f9c8aa0e9016",
-          "position": 47,
-          "no_result": false,
-          "raw_points": null
-        },
-        {
           "pilot_id": "ff0cfdf6-7a52-439e-88bc-32589ddcc27a",
+          "position": 47,
+          "no_result": false,
+          "raw_points": null
+        },
+        {
+          "pilot_id": "1d1d63ba-340a-417f-90f8-87b7632ef50d",
           "position": 47,
           "no_result": false,
           "raw_points": null
@@ -450,12 +450,6 @@
           "raw_points": 800.0
         },
         {
-          "pilot_id": "d8bb6042-7dbe-41ff-8ad4-d4d3f683987c",
-          "position": null,
-          "no_result": true,
-          "raw_points": 800.0
-        },
-        {
           "pilot_id": "3825e8bd-a890-4637-950d-479da915e6f8",
           "position": null,
           "no_result": true,
@@ -469,6 +463,12 @@
         },
         {
           "pilot_id": "60518759-32ec-4316-bbae-db7bdc121f38",
+          "position": null,
+          "no_result": true,
+          "raw_points": 0.0
+        },
+        {
+          "pilot_id": "9c8c70ad-280f-47ca-9443-ab6cf1a76095",
           "position": null,
           "no_result": true,
           "raw_points": 0.0
@@ -498,10 +498,10 @@
           "raw_points": 0.0
         },
         {
-          "pilot_id": "9c8c70ad-280f-47ca-9443-ab6cf1a76095",
+          "pilot_id": "d8bb6042-7dbe-41ff-8ad4-d4d3f683987c",
           "position": null,
           "no_result": true,
-          "raw_points": 0.0
+          "raw_points": 800.0
         },
         {
           "pilot_id": "7dfd6617-eeba-444f-87bc-d7d54404bdfb",
@@ -590,7 +590,7 @@
       ]
     },
     {
-      "task_id": "e7497c43-5da8-4f1b-8576-12879f53c53e",
+      "task_id": "00106331-409f-4dd6-b27b-a83ce4624340",
       "task_number": 3,
       "task_type": "Hesitation Waltz",
       "results": [

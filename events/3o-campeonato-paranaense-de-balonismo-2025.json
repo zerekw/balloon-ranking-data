@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "9c791dfb-dfd5-4fe6-88ad-579b53c466d6",
+      "task_id": "a555a501-3d98-42dc-b3c6-a2e34ab0d8ce",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "task_id": "e204a9f7-a38f-44be-9011-9af676b2b8b4",
+      "task_id": "c46741fc-5178-4b97-8ae2-744e994de7ea",
       "task_number": 2,
       "task_type": "Fly On",
       "results": [
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "task_id": "b3afff6c-59be-45b2-a17f-5979f29d015d",
+      "task_id": "a17eba96-c81f-499a-ab2d-3663184d8b46",
       "task_number": 3,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -249,7 +249,7 @@
       ]
     },
     {
-      "task_id": "69aaec8d-4755-43fc-98b2-74915f779dfc",
+      "task_id": "ee6ad961-54e4-4ee0-a658-76c4b75c5a92",
       "task_number": 4,
       "task_type": "Calculated Rate of Approach Task",
       "results": [
@@ -328,7 +328,7 @@
       ]
     },
     {
-      "task_id": "3e676258-aca0-4534-ba78-df3dd07edc9c",
+      "task_id": "1749c0b6-65eb-4898-9098-9aeefd5600a8",
       "task_number": 5,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -407,7 +407,7 @@
       ]
     },
     {
-      "task_id": "866692ef-c9ee-4db1-abc5-e8a5ec6d1281",
+      "task_id": "3f9c8693-9126-4d99-92d8-469469bf48f3",
       "task_number": 7,
       "task_type": "Fly On",
       "results": [
@@ -442,24 +442,6 @@
           "raw_points": 667.0
         },
         {
-          "pilot_id": "668aa4fd-88cf-4b3a-8de9-6d34492f4b6f",
-          "position": null,
-          "no_result": true,
-          "raw_points": 467.0
-        },
-        {
-          "pilot_id": "b4347b6c-414e-4b4a-bc2c-50d94ee60a89",
-          "position": null,
-          "no_result": true,
-          "raw_points": 467.0
-        },
-        {
-          "pilot_id": "c72d03dd-e4dc-4bc7-b443-a805084c929d",
-          "position": null,
-          "no_result": true,
-          "raw_points": 467.0
-        },
-        {
           "pilot_id": "fd1fee9c-514e-4f50-939a-205b620fd0bf",
           "position": null,
           "no_result": true,
@@ -482,11 +464,29 @@
           "position": null,
           "no_result": true,
           "raw_points": 467.0
+        },
+        {
+          "pilot_id": "668aa4fd-88cf-4b3a-8de9-6d34492f4b6f",
+          "position": null,
+          "no_result": true,
+          "raw_points": 467.0
+        },
+        {
+          "pilot_id": "c72d03dd-e4dc-4bc7-b443-a805084c929d",
+          "position": null,
+          "no_result": true,
+          "raw_points": 467.0
+        },
+        {
+          "pilot_id": "b4347b6c-414e-4b4a-bc2c-50d94ee60a89",
+          "position": null,
+          "no_result": true,
+          "raw_points": 467.0
         }
       ]
     },
     {
-      "task_id": "f1d73e37-78d2-42d4-a3ce-2a0c201a4c30",
+      "task_id": "4851159f-03f7-49a2-ab79-7b624246e33d",
       "task_number": 8,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -565,7 +565,7 @@
       ]
     },
     {
-      "task_id": "7434c8e7-93c1-49c0-bec0-49d2707f4b29",
+      "task_id": "7d15fa91-94c8-48ed-8a89-5efc1594c794",
       "task_number": 9,
       "task_type": "Minimum Distance",
       "results": [
