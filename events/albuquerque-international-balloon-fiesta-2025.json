@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "94bb93e8-a67c-4919-b84f-cdcce0123894",
+      "task_id": "4798c955-4b97-403d-83c5-e7c8dce47354",
       "task_number": 1,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -1081,7 +1081,7 @@
       ]
     },
     {
-      "task_id": "2e156874-1741-4e29-9f98-6f083df09ae5",
+      "task_id": "c1c5fa57-548b-416d-a4b9-12d1cbe925d0",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2150,7 +2150,7 @@
       ]
     },
     {
-      "task_id": "3f5e38d6-12b8-4e32-8f1a-3b7525001192",
+      "task_id": "6d60984b-811f-46b1-a7d2-42943f122089",
       "task_number": 3,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -3219,7 +3219,7 @@
       ]
     },
     {
-      "task_id": "c2dc2d60-2986-46a6-9824-fc71fb1d2d08",
+      "task_id": "e5b6f982-aa97-4816-899b-e104514e7a1e",
       "task_number": 4,
       "task_type": "Maximum Distance Double Drop",
       "results": [
@@ -4288,7 +4288,7 @@
       ]
     },
     {
-      "task_id": "faedd31e-4e87-4886-abc2-77cd6b13dc79",
+      "task_id": "6d6d750f-3393-47ef-afc6-77578c2ece5e",
       "task_number": 5,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -4305,13 +4305,13 @@
           "raw_points": 996.0
         },
         {
-          "pilot_id": "457a98b9-3f80-47df-8c80-13635693d03a",
+          "pilot_id": "d59e9d19-be11-4501-963f-f09a916255a6",
           "position": 3,
           "no_result": false,
           "raw_points": 995.0
         },
         {
-          "pilot_id": "d59e9d19-be11-4501-963f-f09a916255a6",
+          "pilot_id": "457a98b9-3f80-47df-8c80-13635693d03a",
           "position": 3,
           "no_result": false,
           "raw_points": 995.0
@@ -4341,13 +4341,13 @@
           "raw_points": 984.0
         },
         {
-          "pilot_id": "08e97558-a272-43e9-9d96-6f8d417b8c34",
+          "pilot_id": "55e04f75-142c-4089-a437-825785aa38ab",
           "position": 8,
           "no_result": false,
           "raw_points": 984.0
         },
         {
-          "pilot_id": "55e04f75-142c-4089-a437-825785aa38ab",
+          "pilot_id": "08e97558-a272-43e9-9d96-6f8d417b8c34",
           "position": 8,
           "no_result": false,
           "raw_points": 984.0
@@ -5079,12 +5079,6 @@
           "raw_points": 667.0
         },
         {
-          "pilot_id": "c350ddd5-51c0-46ba-ab8c-f80eb2f6d29f",
-          "position": null,
-          "no_result": true,
-          "raw_points": 667.0
-        },
-        {
           "pilot_id": "f8a49e2c-8a44-45b0-8458-8ad23a9877fb",
           "position": null,
           "no_result": true,
@@ -5181,13 +5175,19 @@
           "raw_points": 667.0
         },
         {
+          "pilot_id": "33bb92f9-7391-48c7-a716-ac6d92097474",
+          "position": null,
+          "no_result": true,
+          "raw_points": 667.0
+        },
+        {
           "pilot_id": "7cdc15b8-2f22-4639-a783-e3a86589db5c",
           "position": null,
           "no_result": true,
           "raw_points": 667.0
         },
         {
-          "pilot_id": "33bb92f9-7391-48c7-a716-ac6d92097474",
+          "pilot_id": "c350ddd5-51c0-46ba-ab8c-f80eb2f6d29f",
           "position": null,
           "no_result": true,
           "raw_points": 667.0
@@ -5357,7 +5357,7 @@
       ]
     },
     {
-      "task_id": "74c2c803-f961-4aa4-a6e4-7311d138ae77",
+      "task_id": "cf429b3c-16f6-4f89-b84e-846479a3ea86",
       "task_number": 6,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -6426,7 +6426,7 @@
       ]
     },
     {
-      "task_id": "6c8820e7-1309-406f-b319-07602435bfd7",
+      "task_id": "710a2222-f5c4-4327-9920-1e73a48280fe",
       "task_number": 7,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -7495,7 +7495,7 @@
       ]
     },
     {
-      "task_id": "4f9a661e-6fa9-4514-9f10-0b52c1a394d1",
+      "task_id": "893b0a1f-0526-45ef-ba1e-91786f3c5f7d",
       "task_number": 8,
       "task_type": "Maximum Distance",
       "results": [
