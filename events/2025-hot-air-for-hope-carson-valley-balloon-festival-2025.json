@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "dc46192d-00d4-46fc-b08c-036887267ead",
+      "task_id": "28df4a62-f418-4449-85d7-a7e28268b344",
       "task_number": 1,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "task_id": "252a0dd7-5158-42d2-8a34-5c5118cb4f6c",
+      "task_id": "d745a008-bcf6-4169-b6c0-ee05a466620a",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -270,18 +270,6 @@
           "raw_points": 458.0
         },
         {
-          "pilot_id": "c37d9ca5-a995-414b-b3db-db5123e13ed1",
-          "position": null,
-          "no_result": true,
-          "raw_points": 0.0
-        },
-        {
-          "pilot_id": "702756f1-f214-470e-9d9e-aba0e1b42fb4",
-          "position": null,
-          "no_result": true,
-          "raw_points": 0.0
-        },
-        {
           "pilot_id": "102c8d54-a73e-4880-9980-580ec70908b4",
           "position": null,
           "no_result": true,
@@ -342,7 +330,19 @@
           "raw_points": 258.0
         },
         {
+          "pilot_id": "c37d9ca5-a995-414b-b3db-db5123e13ed1",
+          "position": null,
+          "no_result": true,
+          "raw_points": 0.0
+        },
+        {
           "pilot_id": "074a7f9f-4e0e-4056-a8dc-7003fde5d4ae",
+          "position": null,
+          "no_result": true,
+          "raw_points": 0.0
+        },
+        {
+          "pilot_id": "702756f1-f214-470e-9d9e-aba0e1b42fb4",
           "position": null,
           "no_result": true,
           "raw_points": 0.0
@@ -350,7 +350,7 @@
       ]
     },
     {
-      "task_id": "da4f730a-721f-42ee-b06d-69c9f10798bf",
+      "task_id": "77b4f7b9-102b-4992-b0ba-415e068a9ec9",
       "task_number": 3,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -519,7 +519,7 @@
       ]
     },
     {
-      "task_id": "61204b5c-ba4e-4e49-b3d8-ab21ec698a96",
+      "task_id": "b7f5414a-5050-41cf-97b1-09f48fa23179",
       "task_number": 4,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -688,7 +688,7 @@
       ]
     },
     {
-      "task_id": "697c3b7c-3652-4bd4-9d78-91c49fd1a7ee",
+      "task_id": "421c9e43-1bc9-489f-b0bd-5ee0625292dc",
       "task_number": 5,
       "task_type": "Hesitation Waltz",
       "results": [
