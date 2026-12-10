@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "76a701c2-c2bd-42bb-9444-6f08f60bca68",
+      "task_id": "465f28ef-8fd9-4376-a212-2e0e87969769",
       "task_number": 1,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -1081,7 +1081,7 @@
       ]
     },
     {
-      "task_id": "78fa183b-35e0-494d-a277-f8a94209d5a0",
+      "task_id": "abf7f6e7-81b9-4134-85d9-16dce365457f",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2150,7 +2150,7 @@
       ]
     },
     {
-      "task_id": "9d726784-de82-4d30-890f-0913e373ec27",
+      "task_id": "56855569-f537-46a9-bb43-52b840a27938",
       "task_number": 3,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -3219,7 +3219,7 @@
       ]
     },
     {
-      "task_id": "eec9c059-aef6-4d36-845d-f4cb0309cafd",
+      "task_id": "da46cd05-a31a-4128-a01e-3970ccc5e1dd",
       "task_number": 4,
       "task_type": "Maximum Distance Double Drop",
       "results": [
@@ -4288,7 +4288,7 @@
       ]
     },
     {
-      "task_id": "f9fedeec-1e50-4509-ac70-d02b15a6d2be",
+      "task_id": "b24ea06d-d5a7-429a-b0a5-6ee7351191dd",
       "task_number": 5,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -5357,7 +5357,7 @@
       ]
     },
     {
-      "task_id": "9c4e5369-1fa5-4372-bd13-dd6d450d8bf7",
+      "task_id": "7522d2fd-be6b-424f-a1bf-b3d2fe24ee13",
       "task_number": 6,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -6426,12 +6426,18 @@
       ]
     },
     {
-      "task_id": "9654963a-40bd-4153-afce-106394fe751c",
+      "task_id": "82580ee5-5d04-4b9f-8e40-0d92a131ec5a",
       "task_number": 7,
       "task_type": "Hesitation Waltz",
       "results": [
         {
           "pilot_id": "50b4b52e-91a3-4165-806d-35c7b85cfb2e",
+          "position": 1,
+          "no_result": false,
+          "raw_points": 1000.0
+        },
+        {
+          "pilot_id": "6791478d-6460-4a5a-9c10-8cb805e7ce46",
           "position": 1,
           "no_result": false,
           "raw_points": 1000.0
@@ -6444,12 +6450,6 @@
         },
         {
           "pilot_id": "56a50b38-728f-40fb-952c-975cfef6ca0d",
-          "position": 1,
-          "no_result": false,
-          "raw_points": 1000.0
-        },
-        {
-          "pilot_id": "6791478d-6460-4a5a-9c10-8cb805e7ce46",
           "position": 1,
           "no_result": false,
           "raw_points": 1000.0
@@ -6479,6 +6479,12 @@
           "raw_points": 998.0
         },
         {
+          "pilot_id": "ee16593f-b35e-4fb8-adf4-7f8bc0a563c1",
+          "position": 8,
+          "no_result": false,
+          "raw_points": 998.0
+        },
+        {
           "pilot_id": "d36b6913-7b21-4b41-882b-9e448706ee24",
           "position": 8,
           "no_result": false,
@@ -6491,19 +6497,19 @@
           "raw_points": 998.0
         },
         {
-          "pilot_id": "ee16593f-b35e-4fb8-adf4-7f8bc0a563c1",
-          "position": 8,
-          "no_result": false,
-          "raw_points": 998.0
-        },
-        {
-          "pilot_id": "9d7656be-1fc3-467d-bbac-af04d50cad5c",
+          "pilot_id": "736d8f6d-2bbb-43c1-bf47-2e5523cca1c9",
           "position": 12,
           "no_result": false,
           "raw_points": 997.0
         },
         {
           "pilot_id": "d59e9d19-be11-4501-963f-f09a916255a6",
+          "position": 12,
+          "no_result": false,
+          "raw_points": 997.0
+        },
+        {
+          "pilot_id": "9d7656be-1fc3-467d-bbac-af04d50cad5c",
           "position": 12,
           "no_result": false,
           "raw_points": 997.0
@@ -6521,22 +6527,10 @@
           "raw_points": 997.0
         },
         {
-          "pilot_id": "736d8f6d-2bbb-43c1-bf47-2e5523cca1c9",
-          "position": 12,
-          "no_result": false,
-          "raw_points": 997.0
-        },
-        {
           "pilot_id": "ab2d5950-29c6-4815-bf18-75588345fb74",
           "position": 12,
           "no_result": false,
           "raw_points": 997.0
-        },
-        {
-          "pilot_id": "cff400cf-c617-42e3-98ca-fb1a22388204",
-          "position": 18,
-          "no_result": false,
-          "raw_points": 996.0
         },
         {
           "pilot_id": "d0aae242-1be0-4b09-927b-215e46be63de",
@@ -6551,6 +6545,18 @@
           "raw_points": 996.0
         },
         {
+          "pilot_id": "cff400cf-c617-42e3-98ca-fb1a22388204",
+          "position": 18,
+          "no_result": false,
+          "raw_points": 996.0
+        },
+        {
+          "pilot_id": "dbf0a444-fd62-4546-8753-23cc1f2bcde5",
+          "position": 21,
+          "no_result": false,
+          "raw_points": 995.0
+        },
+        {
           "pilot_id": "291df754-f9b3-4b54-ba55-b85e886f413a",
           "position": 21,
           "no_result": false,
@@ -6563,10 +6569,10 @@
           "raw_points": 995.0
         },
         {
-          "pilot_id": "dbf0a444-fd62-4546-8753-23cc1f2bcde5",
-          "position": 21,
+          "pilot_id": "5169b813-6970-4465-b905-8f06f65dab05",
+          "position": 24,
           "no_result": false,
-          "raw_points": 995.0
+          "raw_points": 994.0
         },
         {
           "pilot_id": "9dc4665c-7ac1-4682-a834-29ddc4416631",
@@ -6575,19 +6581,13 @@
           "raw_points": 994.0
         },
         {
-          "pilot_id": "5169b813-6970-4465-b905-8f06f65dab05",
-          "position": 24,
-          "no_result": false,
-          "raw_points": 994.0
-        },
-        {
-          "pilot_id": "420adf20-15ec-4fd3-b721-ca59c80341df",
+          "pilot_id": "56180943-026b-4ce0-8340-00f072874b88",
           "position": 26,
           "no_result": false,
           "raw_points": 993.0
         },
         {
-          "pilot_id": "56180943-026b-4ce0-8340-00f072874b88",
+          "pilot_id": "420adf20-15ec-4fd3-b721-ca59c80341df",
           "position": 26,
           "no_result": false,
           "raw_points": 993.0
@@ -6623,6 +6623,12 @@
           "raw_points": 992.0
         },
         {
+          "pilot_id": "53954fc8-1b7d-4b40-88ff-0094758332c4",
+          "position": 33,
+          "no_result": false,
+          "raw_points": 991.0
+        },
+        {
           "pilot_id": "07aeaeed-8f17-4438-a800-968261ddc2b5",
           "position": 33,
           "no_result": false,
@@ -6636,12 +6642,6 @@
         },
         {
           "pilot_id": "51b31745-3290-4333-a15a-6027f74fa553",
-          "position": 33,
-          "no_result": false,
-          "raw_points": 991.0
-        },
-        {
-          "pilot_id": "53954fc8-1b7d-4b40-88ff-0094758332c4",
           "position": 33,
           "no_result": false,
           "raw_points": 991.0
@@ -6707,12 +6707,6 @@
           "raw_points": 978.0
         },
         {
-          "pilot_id": "b7cb3833-dc3e-4906-8008-1b45d85cf9da",
-          "position": 47,
-          "no_result": false,
-          "raw_points": 977.0
-        },
-        {
           "pilot_id": "50b7d7eb-e7f4-4865-984f-1fecac992f41",
           "position": 47,
           "no_result": false,
@@ -6726,6 +6720,12 @@
         },
         {
           "pilot_id": "bb19fb21-0e36-4bff-b58e-f05690afa5d3",
+          "position": 47,
+          "no_result": false,
+          "raw_points": 977.0
+        },
+        {
+          "pilot_id": "b7cb3833-dc3e-4906-8008-1b45d85cf9da",
           "position": 47,
           "no_result": false,
           "raw_points": 977.0
@@ -6779,13 +6779,13 @@
           "raw_points": 946.0
         },
         {
-          "pilot_id": "ce4d2f74-cf97-438e-8881-f9a27b241a96",
+          "pilot_id": "ad6a71be-3d0c-4bba-8293-c16048631660",
           "position": 59,
           "no_result": false,
           "raw_points": 939.0
         },
         {
-          "pilot_id": "ad6a71be-3d0c-4bba-8293-c16048631660",
+          "pilot_id": "ce4d2f74-cf97-438e-8881-f9a27b241a96",
           "position": 59,
           "no_result": false,
           "raw_points": 939.0
@@ -6923,7 +6923,19 @@
           "raw_points": 932.0
         },
         {
+          "pilot_id": "7e7fcdde-4a8b-4834-aa10-3fe1e3ec6b2e",
+          "position": 177,
+          "no_result": false,
+          "raw_points": null
+        },
+        {
           "pilot_id": "2c1a946c-e53b-47fb-b328-d1ce7536e8ee",
+          "position": 177,
+          "no_result": false,
+          "raw_points": null
+        },
+        {
+          "pilot_id": "49704fa1-1b86-40a3-9467-4caf92a03330",
           "position": 177,
           "no_result": false,
           "raw_points": null
@@ -6941,276 +6953,6 @@
           "raw_points": null
         },
         {
-          "pilot_id": "7e7fcdde-4a8b-4834-aa10-3fe1e3ec6b2e",
-          "position": 177,
-          "no_result": false,
-          "raw_points": null
-        },
-        {
-          "pilot_id": "49704fa1-1b86-40a3-9467-4caf92a03330",
-          "position": 177,
-          "no_result": false,
-          "raw_points": null
-        },
-        {
-          "pilot_id": "d78fb92e-6b68-4cac-961c-f47d07a65dce",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "76ff9aea-475c-4fa3-8bda-3163c01ec6ff",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "3d7c899c-f1f9-4091-b72e-ba46ecf4140b",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "405c5ffd-2ad6-40a1-b1af-3baf820fa6cd",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "cf5fb0dd-eef6-455c-a027-6e7696cbecb0",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "206cfa81-6382-4da4-8518-429f691ad21d",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "3cfef2b7-6d00-4d6c-ae21-e595718d538e",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "cd4b83f6-4332-4627-a96c-671492ca70d8",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "87cf4dad-7d2e-484c-b828-96731736b9d4",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "820ce48a-4c0b-4633-9b92-2ae0783fb6a2",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "356efec5-24d0-41b9-b85f-66d58a62c654",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "80db78c4-40b2-4699-9e61-ec5ba191f785",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "e1b7aa7f-8845-4d07-8269-d61474e50c0c",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "fd32da15-d642-4947-ba4e-5b76b858d775",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "84b8125b-39a9-4c61-ae24-5103ec58ebaf",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "837e5c24-c4c4-4d3a-b8cd-0bb4de88a644",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "a096fe98-7a92-40da-a034-f4a336290504",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "3bd25eba-8dea-444d-8b79-432a7b9c54aa",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "e86c6e14-3bbe-40c6-addf-752c9a8e4ac3",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "457a98b9-3f80-47df-8c80-13635693d03a",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "75f3d95d-ca4e-47b6-a36d-c9fa4faa17a7",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "f534a2ac-7766-4784-8f39-e6bed1288fec",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "b524a970-16a6-4adf-87be-7bdc37ae2398",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "ae210207-0b15-4a80-b932-ed17ad4f68fa",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "ddd1c1d3-5bcf-4936-9cfb-3868e7e0b8d5",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "1c210557-0449-4313-9755-f03a6a183fdd",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "c443dcfe-9438-4e90-9e18-f93793134951",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "e4e3c71b-7209-44e3-b95e-b00567b76a83",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "96788549-db41-44b5-8ce7-9af1f7ad314e",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "d5c2f566-2274-4439-aabc-f2dc859a6b96",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "5f5865d1-f5a3-429a-8267-7358549d6b10",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "ca80dd9e-dc0d-4738-bd40-7c06bd80a14d",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "fc20a0a3-edae-452f-a393-cb399840165b",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "1101c6ca-7ef5-449f-8031-c713c8c62270",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "661c6276-f2a7-4eea-aead-1f70c071826a",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "0b0b9981-20ad-479e-92d9-c1d3339f6883",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "762c1d38-aecc-496a-8fe4-e5f187791eb9",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "99500619-c013-4fe4-91f1-67118da11252",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "8a776032-335f-4c71-8099-1674796f773b",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "02eed365-d355-4142-8ac9-ef9db192bd5b",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "734107cf-224f-46a6-a4d6-02cb777f64fe",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "be71951a-c647-4f32-beb8-18bb7a14fc04",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
-          "pilot_id": "bfc58de0-2abf-4b78-9e00-627c41f7d90c",
-          "position": null,
-          "no_result": true,
-          "raw_points": 329.0
-        },
-        {
           "pilot_id": "89c20cb1-03a8-4a6a-be1d-8e1b46f820fd",
           "position": null,
           "no_result": true,
@@ -7224,6 +6966,12 @@
         },
         {
           "pilot_id": "386599af-d566-48ec-ac5b-aaa840800806",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "96788549-db41-44b5-8ce7-9af1f7ad314e",
           "position": null,
           "no_result": true,
           "raw_points": 329.0
@@ -7491,11 +7239,263 @@
           "position": null,
           "no_result": true,
           "raw_points": 329.0
+        },
+        {
+          "pilot_id": "d78fb92e-6b68-4cac-961c-f47d07a65dce",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "76ff9aea-475c-4fa3-8bda-3163c01ec6ff",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "405c5ffd-2ad6-40a1-b1af-3baf820fa6cd",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "3d7c899c-f1f9-4091-b72e-ba46ecf4140b",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "cf5fb0dd-eef6-455c-a027-6e7696cbecb0",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "206cfa81-6382-4da4-8518-429f691ad21d",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "3cfef2b7-6d00-4d6c-ae21-e595718d538e",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "cd4b83f6-4332-4627-a96c-671492ca70d8",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "87cf4dad-7d2e-484c-b828-96731736b9d4",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "820ce48a-4c0b-4633-9b92-2ae0783fb6a2",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "356efec5-24d0-41b9-b85f-66d58a62c654",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "80db78c4-40b2-4699-9e61-ec5ba191f785",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "e1b7aa7f-8845-4d07-8269-d61474e50c0c",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "fd32da15-d642-4947-ba4e-5b76b858d775",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "84b8125b-39a9-4c61-ae24-5103ec58ebaf",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "837e5c24-c4c4-4d3a-b8cd-0bb4de88a644",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "a096fe98-7a92-40da-a034-f4a336290504",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "3bd25eba-8dea-444d-8b79-432a7b9c54aa",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "e86c6e14-3bbe-40c6-addf-752c9a8e4ac3",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "457a98b9-3f80-47df-8c80-13635693d03a",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "75f3d95d-ca4e-47b6-a36d-c9fa4faa17a7",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "f534a2ac-7766-4784-8f39-e6bed1288fec",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "b524a970-16a6-4adf-87be-7bdc37ae2398",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "ae210207-0b15-4a80-b932-ed17ad4f68fa",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "ddd1c1d3-5bcf-4936-9cfb-3868e7e0b8d5",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "1c210557-0449-4313-9755-f03a6a183fdd",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "c443dcfe-9438-4e90-9e18-f93793134951",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "e4e3c71b-7209-44e3-b95e-b00567b76a83",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "d5c2f566-2274-4439-aabc-f2dc859a6b96",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "5f5865d1-f5a3-429a-8267-7358549d6b10",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "ca80dd9e-dc0d-4738-bd40-7c06bd80a14d",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "fc20a0a3-edae-452f-a393-cb399840165b",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "1101c6ca-7ef5-449f-8031-c713c8c62270",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "661c6276-f2a7-4eea-aead-1f70c071826a",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "0b0b9981-20ad-479e-92d9-c1d3339f6883",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "762c1d38-aecc-496a-8fe4-e5f187791eb9",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "99500619-c013-4fe4-91f1-67118da11252",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "8a776032-335f-4c71-8099-1674796f773b",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "02eed365-d355-4142-8ac9-ef9db192bd5b",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "734107cf-224f-46a6-a4d6-02cb777f64fe",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "be71951a-c647-4f32-beb8-18bb7a14fc04",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
+        },
+        {
+          "pilot_id": "bfc58de0-2abf-4b78-9e00-627c41f7d90c",
+          "position": null,
+          "no_result": true,
+          "raw_points": 329.0
         }
       ]
     },
     {
-      "task_id": "c4cba1e5-6048-4d72-9bf9-eff2f5d439e5",
+      "task_id": "21d14a14-f8cf-414c-ae06-c5d2bef34ba6",
       "task_number": 8,
       "task_type": "Maximum Distance",
       "results": [

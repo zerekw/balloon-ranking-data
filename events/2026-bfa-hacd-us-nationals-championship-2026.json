@@ -8,11 +8,11 @@
   "location": "Scottsbluff County, Nebraska, United States",
   "source": "watchmefly",
   "source_event_id": "usnationals2026",
-  "sof": 1647.1093983838437,
+  "sof": 1647.1093983838405,
   "included": true,
   "tasks": [
     {
-      "task_id": "bf359950-7460-434a-ba65-a6afa0dffc92",
+      "task_id": "6dbafa06-baf6-4050-a915-d6cbef6190dc",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -211,7 +211,7 @@
       ]
     },
     {
-      "task_id": "d4d2ef27-599e-4b3d-975d-7d4399d2a920",
+      "task_id": "6c208fdf-bd74-4588-b323-16ffd23b7a26",
       "task_number": 2,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -410,7 +410,7 @@
       ]
     },
     {
-      "task_id": "5890e065-ef59-452b-854d-327d0a53d679",
+      "task_id": "75ca9d8c-f381-4a57-a460-3347a39e6184",
       "task_number": 3,
       "task_type": "Fly On",
       "results": [
@@ -609,7 +609,7 @@
       ]
     },
     {
-      "task_id": "a9ee2e91-d25e-489c-8d42-71afe106178a",
+      "task_id": "61a53570-c75f-475b-a1e1-894407685d44",
       "task_number": 4,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -808,7 +808,7 @@
       ]
     },
     {
-      "task_id": "e36dea0d-4a4e-44be-aad5-33a13b4e2cf9",
+      "task_id": "6ad35b76-5a4e-4db2-9545-8af83a42a017",
       "task_number": 5,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -1007,7 +1007,7 @@
       ]
     },
     {
-      "task_id": "55697dd7-24ae-478a-8177-90d97f05ce72",
+      "task_id": "8030c1c2-b24d-48c2-8f59-f3b67d5a2932",
       "task_number": 6,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -1206,7 +1206,7 @@
       ]
     },
     {
-      "task_id": "2385bdf9-791b-4605-9228-b17d45dfbf64",
+      "task_id": "1b50ca35-1595-4ed5-9cfd-73cf7983ff01",
       "task_number": 7,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1405,7 +1405,7 @@
       ]
     },
     {
-      "task_id": "c74e2428-c646-43ff-9f0b-e8af7c5cd536",
+      "task_id": "b8321c21-e02c-4b93-91ef-0c0d032bded1",
       "task_number": 8,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1604,7 +1604,7 @@
       ]
     },
     {
-      "task_id": "9f3a8937-5d73-4b99-8023-8a51b1d37cf9",
+      "task_id": "411bd5cc-09cf-4b26-97c4-8d90b213e4d0",
       "task_number": 9,
       "task_type": "Fly On",
       "results": [
@@ -1803,7 +1803,7 @@
       ]
     },
     {
-      "task_id": "954cd13e-8f02-4044-9fbd-4c596055ac90",
+      "task_id": "e62b7240-4c44-4a86-92a5-27ee2584ce8e",
       "task_number": 10,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2002,7 +2002,7 @@
       ]
     },
     {
-      "task_id": "df17eab0-3be3-4442-b490-e72f6c8935c2",
+      "task_id": "85868c49-fa16-40e4-a59c-448e0eebb6bc",
       "task_number": 11,
       "task_type": "Land Run",
       "results": [
@@ -2201,7 +2201,7 @@
       ]
     },
     {
-      "task_id": "cf218761-af00-4e46-9219-87b55ea15e6a",
+      "task_id": "cec53328-559c-4578-a59f-90291cc1e4c1",
       "task_number": 12,
       "task_type": "Calculated Rate of Approach Task",
       "results": [
@@ -2400,7 +2400,7 @@
       ]
     },
     {
-      "task_id": "f3319df7-b599-49a0-b25c-f86e14696ac5",
+      "task_id": "9565b266-1b05-43be-b4c1-daeb9b553db3",
       "task_number": 13,
       "task_type": "Fly On",
       "results": [
@@ -2599,7 +2599,7 @@
       ]
     },
     {
-      "task_id": "634ed60b-3ec4-4990-bc79-1740917dc88d",
+      "task_id": "ae382d02-6fd6-4cf8-be7e-a2aa5fbda0e7",
       "task_number": 14,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2798,7 +2798,7 @@
       ]
     },
     {
-      "task_id": "0e620a29-9d2d-48b7-b961-9758187bb104",
+      "task_id": "40c19b1e-7e77-4b43-ad71-3c66f19e35a0",
       "task_number": 15,
       "task_type": "Fly On",
       "results": [
@@ -2997,7 +2997,7 @@
       ]
     },
     {
-      "task_id": "2d790ceb-6d8f-4110-a9a5-a899256c1b59",
+      "task_id": "ddc3c3a6-6934-4351-a64e-151c022dc113",
       "task_number": 16,
       "task_type": "Elbow",
       "results": [
