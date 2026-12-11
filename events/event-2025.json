@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "96699988-d7e6-4822-ad7c-9233a0a8ee4b",
+      "task_id": "cd7430da-71fb-49ad-a0d5-10892a6e62d4",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -307,7 +307,7 @@
       ]
     },
     {
-      "task_id": "3f887079-c52a-4ada-b619-4974d669f333",
+      "task_id": "1e5e0e64-2102-42ce-b36d-b69b5348369a",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -602,7 +602,7 @@
       ]
     },
     {
-      "task_id": "7090d530-1f18-4177-a04a-332501b051c6",
+      "task_id": "db23a4a8-bda9-4fea-8e43-0d622b69f3be",
       "task_number": 3,
       "task_type": "Fly In",
       "results": [
@@ -897,7 +897,7 @@
       ]
     },
     {
-      "task_id": "d4a79083-e94d-43b2-8b3d-697b67cf38f2",
+      "task_id": "5f249425-678a-4f02-8b51-48613e90c322",
       "task_number": 4,
       "task_type": "Fly On",
       "results": [
@@ -1192,7 +1192,7 @@
       ]
     },
     {
-      "task_id": "30b8fa3e-4357-4882-ad45-bb6041f8e3b4",
+      "task_id": "ff501cc1-526f-44c1-a7a9-7cb1119eef10",
       "task_number": 8,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -1487,7 +1487,7 @@
       ]
     },
     {
-      "task_id": "e08d9d55-cd42-49d2-8802-f2fc8a0dd531",
+      "task_id": "6404f13b-f1b2-4742-9571-bd875ca5eecf",
       "task_number": 9,
       "task_type": "Fly In",
       "results": [
@@ -1782,7 +1782,7 @@
       ]
     },
     {
-      "task_id": "1eae676f-3f1f-43cf-99a0-cf755f307338",
+      "task_id": "6a0f31f6-3f78-4110-afcb-14d97426bed7",
       "task_number": 10,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -2077,7 +2077,7 @@
       ]
     },
     {
-      "task_id": "2da46373-75b4-40e0-8ed5-00624434dd26",
+      "task_id": "05054f79-7047-4055-a1ab-03f8cd5f780c",
       "task_number": 11,
       "task_type": "Elbow",
       "results": [
@@ -2372,7 +2372,7 @@
       ]
     },
     {
-      "task_id": "108b00fa-c6f2-46ec-bfda-2f5b7aa1f8e0",
+      "task_id": "da021d05-80c9-4d89-942a-e83dce772472",
       "task_number": 12,
       "task_type": "3D Shape Task",
       "results": [
@@ -2629,19 +2629,19 @@
           "raw_points": 128.0
         },
         {
-          "pilot_id": "710559ce-02f5-418f-9f16-d048eab31aa8",
-          "position": null,
-          "no_result": true,
-          "raw_points": 64.0
-        },
-        {
           "pilot_id": "9bf19627-9649-460b-a8ca-4946d50cb6bc",
           "position": null,
           "no_result": true,
           "raw_points": 64.0
         },
         {
-          "pilot_id": "fb6969c2-17ab-457e-8ef6-4678bfb46ad5",
+          "pilot_id": "bd3dd6e6-a311-42de-a546-28cb5c8ab4b2",
+          "position": null,
+          "no_result": true,
+          "raw_points": 0.0
+        },
+        {
+          "pilot_id": "33a5f1e8-a330-486d-91be-c4bf3f88ebe7",
           "position": null,
           "no_result": true,
           "raw_points": 64.0
@@ -2653,21 +2653,21 @@
           "raw_points": 64.0
         },
         {
-          "pilot_id": "33a5f1e8-a330-486d-91be-c4bf3f88ebe7",
+          "pilot_id": "fb6969c2-17ab-457e-8ef6-4678bfb46ad5",
           "position": null,
           "no_result": true,
           "raw_points": 64.0
         },
         {
-          "pilot_id": "bd3dd6e6-a311-42de-a546-28cb5c8ab4b2",
+          "pilot_id": "710559ce-02f5-418f-9f16-d048eab31aa8",
           "position": null,
           "no_result": true,
-          "raw_points": 0.0
+          "raw_points": 64.0
         }
       ]
     },
     {
-      "task_id": "df11279e-1a09-4b56-8500-500dcc5e7fb7",
+      "task_id": "78031966-0c65-47c1-b3e8-be6858775d51",
       "task_number": 13,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -2962,7 +2962,7 @@
       ]
     },
     {
-      "task_id": "dcbc47cf-979c-4eb2-a84a-72d78b592dae",
+      "task_id": "5a60936c-f8e3-458d-a562-1dcfa98b8bae",
       "task_number": 14,
       "task_type": "Judge Declared Goal",
       "results": [

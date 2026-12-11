@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "9d0917e2-f5d3-44b2-a35c-55a0c00c948b",
+      "task_id": "5497fa96-f334-4efd-bd50-1ac251fc7dd0",
       "task_number": 1,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -247,7 +247,7 @@
       ]
     },
     {
-      "task_id": "052db410-3ba5-4b0e-af1a-dc8fd5108859",
+      "task_id": "e7c155be-7c49-4256-8fd6-be4cd8bde814",
       "task_number": 2,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -482,7 +482,7 @@
       ]
     },
     {
-      "task_id": "c4674103-d6db-4812-b179-f59d54108bca",
+      "task_id": "5a7b783b-b51a-43de-bbf5-cca4fb085d32",
       "task_number": 3,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -717,7 +717,7 @@
       ]
     },
     {
-      "task_id": "fdc10f75-cfa1-41a3-9862-5b712c335d42",
+      "task_id": "07da524f-0b34-43de-a98a-9a2a1fe478f7",
       "task_number": 4,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -952,7 +952,7 @@
       ]
     },
     {
-      "task_id": "96571dab-9995-4ce6-a3cf-6c41df80ffb4",
+      "task_id": "691740cc-6c23-4538-a310-d6435625d253",
       "task_number": 5,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1059,6 +1059,42 @@
           "raw_points": null
         },
         {
+          "pilot_id": "a56d693b-0ea7-4ebd-a318-076e71e91a34",
+          "position": null,
+          "no_result": true,
+          "raw_points": 394.0
+        },
+        {
+          "pilot_id": "f9217354-e221-4e23-93c1-54fbf2cc7897",
+          "position": null,
+          "no_result": true,
+          "raw_points": 394.0
+        },
+        {
+          "pilot_id": "7cdc15b8-2f22-4639-a783-e3a86589db5c",
+          "position": null,
+          "no_result": true,
+          "raw_points": 394.0
+        },
+        {
+          "pilot_id": "92d5768d-7904-4485-9d13-d7d5539c4809",
+          "position": null,
+          "no_result": true,
+          "raw_points": 394.0
+        },
+        {
+          "pilot_id": "a5e346bf-3f6c-423f-820e-33ca5154b2fb",
+          "position": null,
+          "no_result": true,
+          "raw_points": 394.0
+        },
+        {
+          "pilot_id": "738e8c01-6883-4801-b766-aaeca7a7fc02",
+          "position": null,
+          "no_result": true,
+          "raw_points": 394.0
+        },
+        {
           "pilot_id": "56aa4ce0-f8ff-44b8-83fe-dc3322c171df",
           "position": null,
           "no_result": true,
@@ -1077,13 +1113,13 @@
           "raw_points": 394.0
         },
         {
-          "pilot_id": "dd49dc61-fd7b-4a63-b314-df9803f46f3e",
+          "pilot_id": "07ae967b-6f81-4c7b-88b2-5e856f280d6e",
           "position": null,
           "no_result": true,
           "raw_points": 394.0
         },
         {
-          "pilot_id": "07ae967b-6f81-4c7b-88b2-5e856f280d6e",
+          "pilot_id": "dd49dc61-fd7b-4a63-b314-df9803f46f3e",
           "position": null,
           "no_result": true,
           "raw_points": 394.0
@@ -1144,42 +1180,6 @@
         },
         {
           "pilot_id": "923ad58f-70bb-42da-bf4c-7e94674f9062",
-          "position": null,
-          "no_result": true,
-          "raw_points": 394.0
-        },
-        {
-          "pilot_id": "a56d693b-0ea7-4ebd-a318-076e71e91a34",
-          "position": null,
-          "no_result": true,
-          "raw_points": 394.0
-        },
-        {
-          "pilot_id": "f9217354-e221-4e23-93c1-54fbf2cc7897",
-          "position": null,
-          "no_result": true,
-          "raw_points": 394.0
-        },
-        {
-          "pilot_id": "7cdc15b8-2f22-4639-a783-e3a86589db5c",
-          "position": null,
-          "no_result": true,
-          "raw_points": 394.0
-        },
-        {
-          "pilot_id": "92d5768d-7904-4485-9d13-d7d5539c4809",
-          "position": null,
-          "no_result": true,
-          "raw_points": 394.0
-        },
-        {
-          "pilot_id": "a5e346bf-3f6c-423f-820e-33ca5154b2fb",
-          "position": null,
-          "no_result": true,
-          "raw_points": 394.0
-        },
-        {
-          "pilot_id": "738e8c01-6883-4801-b766-aaeca7a7fc02",
           "position": null,
           "no_result": true,
           "raw_points": 394.0
