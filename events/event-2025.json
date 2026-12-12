@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "cd7430da-71fb-49ad-a0d5-10892a6e62d4",
+      "task_id": "f05b50dd-4295-4e66-9e75-1f51806220df",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -307,7 +307,7 @@
       ]
     },
     {
-      "task_id": "1e5e0e64-2102-42ce-b36d-b69b5348369a",
+      "task_id": "18a4385e-e6e5-4982-a7ca-fce00f32a3c4",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -602,7 +602,7 @@
       ]
     },
     {
-      "task_id": "db23a4a8-bda9-4fea-8e43-0d622b69f3be",
+      "task_id": "27628c23-67bf-4b41-b9c2-1a771ac7fb35",
       "task_number": 3,
       "task_type": "Fly In",
       "results": [
@@ -897,7 +897,7 @@
       ]
     },
     {
-      "task_id": "5f249425-678a-4f02-8b51-48613e90c322",
+      "task_id": "b4025317-b0a3-4892-81ad-932f3d0fe61b",
       "task_number": 4,
       "task_type": "Fly On",
       "results": [
@@ -1192,7 +1192,7 @@
       ]
     },
     {
-      "task_id": "ff501cc1-526f-44c1-a7a9-7cb1119eef10",
+      "task_id": "fb985235-b0f5-4b23-9b41-b08032753b07",
       "task_number": 8,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -1487,7 +1487,7 @@
       ]
     },
     {
-      "task_id": "6404f13b-f1b2-4742-9571-bd875ca5eecf",
+      "task_id": "3318cbb8-b63b-411b-8e09-9f699c9b9bc3",
       "task_number": 9,
       "task_type": "Fly In",
       "results": [
@@ -1782,7 +1782,7 @@
       ]
     },
     {
-      "task_id": "6a0f31f6-3f78-4110-afcb-14d97426bed7",
+      "task_id": "7854d119-03b0-4e88-b9da-8709cf8fb800",
       "task_number": 10,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -2077,7 +2077,7 @@
       ]
     },
     {
-      "task_id": "05054f79-7047-4055-a1ab-03f8cd5f780c",
+      "task_id": "a10753b9-f5a3-48c0-867b-aad635efc283",
       "task_number": 11,
       "task_type": "Elbow",
       "results": [
@@ -2372,7 +2372,7 @@
       ]
     },
     {
-      "task_id": "da021d05-80c9-4d89-942a-e83dce772472",
+      "task_id": "c809308c-f52c-44bc-b557-99be196c8f4b",
       "task_number": 12,
       "task_type": "3D Shape Task",
       "results": [
@@ -2629,25 +2629,13 @@
           "raw_points": 128.0
         },
         {
+          "pilot_id": "710559ce-02f5-418f-9f16-d048eab31aa8",
+          "position": null,
+          "no_result": true,
+          "raw_points": 64.0
+        },
+        {
           "pilot_id": "9bf19627-9649-460b-a8ca-4946d50cb6bc",
-          "position": null,
-          "no_result": true,
-          "raw_points": 64.0
-        },
-        {
-          "pilot_id": "bd3dd6e6-a311-42de-a546-28cb5c8ab4b2",
-          "position": null,
-          "no_result": true,
-          "raw_points": 0.0
-        },
-        {
-          "pilot_id": "33a5f1e8-a330-486d-91be-c4bf3f88ebe7",
-          "position": null,
-          "no_result": true,
-          "raw_points": 64.0
-        },
-        {
-          "pilot_id": "4df77295-9bd3-4311-a254-6adcf995e03b",
           "position": null,
           "no_result": true,
           "raw_points": 64.0
@@ -2659,15 +2647,27 @@
           "raw_points": 64.0
         },
         {
-          "pilot_id": "710559ce-02f5-418f-9f16-d048eab31aa8",
+          "pilot_id": "4df77295-9bd3-4311-a254-6adcf995e03b",
           "position": null,
           "no_result": true,
           "raw_points": 64.0
+        },
+        {
+          "pilot_id": "33a5f1e8-a330-486d-91be-c4bf3f88ebe7",
+          "position": null,
+          "no_result": true,
+          "raw_points": 64.0
+        },
+        {
+          "pilot_id": "bd3dd6e6-a311-42de-a546-28cb5c8ab4b2",
+          "position": null,
+          "no_result": true,
+          "raw_points": 0.0
         }
       ]
     },
     {
-      "task_id": "78031966-0c65-47c1-b3e8-be6858775d51",
+      "task_id": "55ed2b4c-dacf-4bca-b1b1-83ce4046feb7",
       "task_number": 13,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -2962,7 +2962,7 @@
       ]
     },
     {
-      "task_id": "5a60936c-f8e3-458d-a562-1dcfa98b8bae",
+      "task_id": "06a042e5-4445-4e1b-8bf0-ef630293683c",
       "task_number": 14,
       "task_type": "Judge Declared Goal",
       "results": [
