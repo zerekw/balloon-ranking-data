@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "bc7ee06a-0fe7-43f4-835e-56edabf41394",
+      "task_id": "61a2d4e8-cca7-4564-a924-8c934ea6a92a",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "task_id": "20639b67-e181-4d77-a91c-5c2713b53319",
+      "task_id": "7bc5ed68-344a-4693-acfd-b6fe51681945",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -314,7 +314,7 @@
       ]
     },
     {
-      "task_id": "ddcb19e0-545d-4edc-8ebb-e5685e0e8986",
+      "task_id": "37d4cfdf-9ee2-4042-a573-c0c21c268877",
       "task_number": 3,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -335,18 +335,6 @@
           "position": 3,
           "no_result": false,
           "raw_points": 917.0
-        },
-        {
-          "pilot_id": "6528eaf8-f29c-486d-b451-617174141386",
-          "position": null,
-          "no_result": true,
-          "raw_points": 717.0
-        },
-        {
-          "pilot_id": "0dd7ffa6-e677-450a-9bd8-d7f1364b60ff",
-          "position": null,
-          "no_result": true,
-          "raw_points": 717.0
         },
         {
           "pilot_id": "c046a186-22bf-45c4-ad43-fd35bd4fb9bb",
@@ -439,13 +427,13 @@
           "raw_points": 717.0
         },
         {
-          "pilot_id": "18deb486-b5fd-4a13-8d17-9203da448517",
+          "pilot_id": "12e28272-cc93-4cf4-ab8f-444a11fc1845",
           "position": null,
           "no_result": true,
           "raw_points": 717.0
         },
         {
-          "pilot_id": "12e28272-cc93-4cf4-ab8f-444a11fc1845",
+          "pilot_id": "18deb486-b5fd-4a13-8d17-9203da448517",
           "position": null,
           "no_result": true,
           "raw_points": 717.0
@@ -461,11 +449,23 @@
           "position": null,
           "no_result": true,
           "raw_points": 717.0
+        },
+        {
+          "pilot_id": "6528eaf8-f29c-486d-b451-617174141386",
+          "position": null,
+          "no_result": true,
+          "raw_points": 717.0
+        },
+        {
+          "pilot_id": "0dd7ffa6-e677-450a-9bd8-d7f1364b60ff",
+          "position": null,
+          "no_result": true,
+          "raw_points": 717.0
         }
       ]
     },
     {
-      "task_id": "30954596-b413-42e2-be62-0a11cff66d7c",
+      "task_id": "87c0d791-dc90-493a-864c-0fae7bfbd460",
       "task_number": 4,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -616,7 +616,7 @@
       ]
     },
     {
-      "task_id": "764a4175-b170-4d8a-9997-e961d6045389",
+      "task_id": "ad762569-a369-478c-a633-dcb98d4e9653",
       "task_number": 5,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -767,7 +767,7 @@
       ]
     },
     {
-      "task_id": "2f3955be-80e1-413d-9cfa-3c7d2e47c794",
+      "task_id": "5d486ca5-ef18-49fd-964f-d064825b6718",
       "task_number": 6,
       "task_type": "Angle",
       "results": [
@@ -918,7 +918,7 @@
       ]
     },
     {
-      "task_id": "930154d1-81b7-4d0d-aeac-bae42e8cb568",
+      "task_id": "45cdfc5c-eb7e-4154-9656-6335afd767e9",
       "task_number": 7,
       "task_type": "3D Shape Task",
       "results": [
@@ -1069,7 +1069,7 @@
       ]
     },
     {
-      "task_id": "b4d08ed7-3800-433d-9724-44d48427781f",
+      "task_id": "070e382a-2ee0-4b1a-859c-4c7cec052eda",
       "task_number": 8,
       "task_type": "Fly In",
       "results": [
@@ -1220,7 +1220,7 @@
       ]
     },
     {
-      "task_id": "99b793a3-32aa-4b3e-83f4-dc98533d830f",
+      "task_id": "25dbfb43-cdc5-45d4-a9d1-50ca7e14b197",
       "task_number": 9,
       "task_type": "Watership Down",
       "results": [
@@ -1371,7 +1371,7 @@
       ]
     },
     {
-      "task_id": "f7859c21-7f5b-443b-a092-a75229e62705",
+      "task_id": "3b53e8d1-47de-416e-8a72-80bdd601d377",
       "task_number": 10,
       "task_type": "Land Run",
       "results": [
@@ -1522,7 +1522,7 @@
       ]
     },
     {
-      "task_id": "fb2971a3-8c55-4722-8f29-743723370e13",
+      "task_id": "01915be5-57d6-4a08-8c33-33712f808be6",
       "task_number": 11,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -1673,7 +1673,7 @@
       ]
     },
     {
-      "task_id": "56b0d120-b289-48ab-99f8-c75db7e19eb0",
+      "task_id": "7918eedd-aecd-4d36-b0e8-5205a50f2830",
       "task_number": 12,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1824,7 +1824,7 @@
       ]
     },
     {
-      "task_id": "17d7ee99-73dd-4390-a9b2-ac838a558b80",
+      "task_id": "d99e1633-0bbe-4fbe-9fa6-7cfa8e375492",
       "task_number": 13,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -1975,7 +1975,7 @@
       ]
     },
     {
-      "task_id": "88c56e3a-680e-4793-ac40-364f3dfd686f",
+      "task_id": "70dca211-b717-4ecd-ba9c-961bc8c3d5e6",
       "task_number": 14,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2126,7 +2126,7 @@
       ]
     },
     {
-      "task_id": "21fe57ab-2e79-4c4f-b1da-dd2c90d494de",
+      "task_id": "326160de-8dd1-441a-9def-bc0768e38b04",
       "task_number": 15,
       "task_type": "Land Run",
       "results": [
@@ -2277,7 +2277,7 @@
       ]
     },
     {
-      "task_id": "5664ae1d-ab81-416c-b4d7-7102d9a2ac19",
+      "task_id": "d361132f-b7f6-46ab-89ef-696ea161a1e2",
       "task_number": 16,
       "task_type": "3D Shape Task",
       "results": [
@@ -2428,7 +2428,7 @@
       ]
     },
     {
-      "task_id": "5e4bd391-7364-4f6e-875f-282337fa0adc",
+      "task_id": "6a7a046b-f74b-41f9-9656-90e173f52b19",
       "task_number": 17,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -2579,7 +2579,7 @@
       ]
     },
     {
-      "task_id": "ef848b8e-fc3b-4e6e-9ac5-b5f760ebc111",
+      "task_id": "990fe47a-8823-4221-b776-4ce659d8563f",
       "task_number": 18,
       "task_type": "Hare and Hounds",
       "results": [
