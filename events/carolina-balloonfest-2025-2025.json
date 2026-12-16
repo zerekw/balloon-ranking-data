@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "5fc28e53-0ec0-44bd-acc4-06c9db382f7c",
+      "task_id": "0d42b900-860b-4c2a-8edf-4a0bbc7c76ce",
       "task_number": 1,
       "task_type": "Fly In",
       "results": [
@@ -301,7 +301,7 @@
       ]
     },
     {
-      "task_id": "af1daf57-7cf5-46fa-82d8-3b6efec2ec87",
+      "task_id": "b91135a4-52bf-4747-a3fc-357e44e1028c",
       "task_number": 2,
       "task_type": "Maximum Distance",
       "results": [
@@ -590,10 +590,22 @@
       ]
     },
     {
-      "task_id": "cda1d0c3-6a40-48af-ac07-4d3e2ed48cfd",
+      "task_id": "0d52525d-c18e-480f-b8af-78e2b7e7d4e7",
       "task_number": 3,
       "task_type": "Hesitation Waltz",
       "results": [
+        {
+          "pilot_id": "7dfd6617-eeba-444f-87bc-d7d54404bdfb",
+          "position": null,
+          "no_result": true,
+          "raw_points": 500.0
+        },
+        {
+          "pilot_id": "8971b451-f6f7-4f9f-8b9e-26dca3c20ba2",
+          "position": null,
+          "no_result": true,
+          "raw_points": 500.0
+        },
         {
           "pilot_id": "9345135b-f100-48c0-83f3-30af52696489",
           "position": null,
@@ -779,18 +791,6 @@
           "position": null,
           "no_result": true,
           "raw_points": 0.0
-        },
-        {
-          "pilot_id": "7dfd6617-eeba-444f-87bc-d7d54404bdfb",
-          "position": null,
-          "no_result": true,
-          "raw_points": 500.0
-        },
-        {
-          "pilot_id": "8971b451-f6f7-4f9f-8b9e-26dca3c20ba2",
-          "position": null,
-          "no_result": true,
-          "raw_points": 500.0
         }
       ]
     }
