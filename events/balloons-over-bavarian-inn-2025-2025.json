@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "7333e834-0a09-48b3-9c15-77fab860f697",
+      "task_id": "1aaaa06e-2288-4794-a490-8f3769d1c1f8",
       "task_number": 1,
       "task_type": "Fly In",
       "results": [
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "task_id": "dceb6c4a-8b89-4852-9a1f-835961a8a125",
+      "task_id": "8ce9222c-fadf-46f6-8df7-697b8bcce4d6",
       "task_number": 2,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -314,7 +314,7 @@
       ]
     },
     {
-      "task_id": "f64ed084-03f6-4261-81c8-6c7cc1c769db",
+      "task_id": "289e7fd9-d5a6-4035-966a-7fa9d040aeb1",
       "task_number": 3,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -465,7 +465,7 @@
       ]
     },
     {
-      "task_id": "d9868e54-4b85-455a-94d4-ef2b3b03a5b4",
+      "task_id": "e469f63b-6059-4df6-80ce-46d474079bec",
       "task_number": 4,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -616,7 +616,7 @@
       ]
     },
     {
-      "task_id": "c14a4bb0-efea-4a61-80e8-d30da317e263",
+      "task_id": "86035402-2dde-43d4-86db-a5908af818e1",
       "task_number": 5,
       "task_type": "Fly In",
       "results": [
@@ -767,7 +767,7 @@
       ]
     },
     {
-      "task_id": "e6376a7a-3dce-42a0-a8e9-78792db4e480",
+      "task_id": "e87cd773-7809-418a-8071-4b6986f67c22",
       "task_number": 6,
       "task_type": "Maximum Distance Double Drop",
       "results": [
@@ -788,24 +788,6 @@
           "position": 3,
           "no_result": false,
           "raw_points": 913.0
-        },
-        {
-          "pilot_id": "cf370946-24f7-4278-8839-a083d17f0681",
-          "position": null,
-          "no_result": true,
-          "raw_points": 713.0
-        },
-        {
-          "pilot_id": "4a9ded5c-8165-4fc9-82c9-38458fb39543",
-          "position": null,
-          "no_result": true,
-          "raw_points": 713.0
-        },
-        {
-          "pilot_id": "385a009e-de2d-4867-9ea6-77528e23c91b",
-          "position": null,
-          "no_result": true,
-          "raw_points": 0.0
         },
         {
           "pilot_id": "af5bca5f-d888-4e48-8de1-e3a838238604",
@@ -892,13 +874,13 @@
           "raw_points": 713.0
         },
         {
-          "pilot_id": "2f6bf792-4185-4d09-8d50-b25749f8cf2b",
+          "pilot_id": "a288f556-298d-4ab2-b04e-f59493e9f85f",
           "position": null,
           "no_result": true,
           "raw_points": 713.0
         },
         {
-          "pilot_id": "a288f556-298d-4ab2-b04e-f59493e9f85f",
+          "pilot_id": "2f6bf792-4185-4d09-8d50-b25749f8cf2b",
           "position": null,
           "no_result": true,
           "raw_points": 713.0
@@ -914,11 +896,29 @@
           "position": null,
           "no_result": true,
           "raw_points": 713.0
+        },
+        {
+          "pilot_id": "cf370946-24f7-4278-8839-a083d17f0681",
+          "position": null,
+          "no_result": true,
+          "raw_points": 713.0
+        },
+        {
+          "pilot_id": "4a9ded5c-8165-4fc9-82c9-38458fb39543",
+          "position": null,
+          "no_result": true,
+          "raw_points": 713.0
+        },
+        {
+          "pilot_id": "385a009e-de2d-4867-9ea6-77528e23c91b",
+          "position": null,
+          "no_result": true,
+          "raw_points": 0.0
         }
       ]
     },
     {
-      "task_id": "cbcf446b-cb12-408f-80ad-6fab7d02da85",
+      "task_id": "a28ad26e-8202-4a25-84c2-176f474cafbe",
       "task_number": 7,
       "task_type": "Hesitation Waltz",
       "results": [
