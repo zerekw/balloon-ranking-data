@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "6a011be1-060f-4baa-bb25-20f1909bc2f8",
+      "task_id": "4e921cb1-3005-4a39-a07f-c5e0fbe56ca4",
       "task_number": 1,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -1129,7 +1129,7 @@
       ]
     },
     {
-      "task_id": "fd145c90-d3db-4ce1-bf0f-29b76109b2d3",
+      "task_id": "045abfa7-dddc-487f-ae69-29ad8cc9e514",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2246,7 +2246,7 @@
       ]
     },
     {
-      "task_id": "ee6c663b-a619-49a4-bb46-1fdcff5e54bf",
+      "task_id": "26847e61-0f04-46ff-ba13-141976497d4d",
       "task_number": 3,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -2263,7 +2263,7 @@
           "raw_points": 1000.0
         },
         {
-          "pilot_id": "d36b6913-7b21-4b41-882b-9e448706ee24",
+          "pilot_id": "834b7265-bafe-4f28-b130-a7e67bb80022",
           "position": 3,
           "no_result": false,
           "raw_points": 999.0
@@ -2287,19 +2287,19 @@
           "raw_points": 999.0
         },
         {
-          "pilot_id": "834b7265-bafe-4f28-b130-a7e67bb80022",
+          "pilot_id": "d36b6913-7b21-4b41-882b-9e448706ee24",
           "position": 3,
           "no_result": false,
           "raw_points": 999.0
         },
         {
-          "pilot_id": "d3f5ccae-4c21-4539-a28e-1aa63b231c27",
+          "pilot_id": "07ae967b-6f81-4c7b-88b2-5e856f280d6e",
           "position": 8,
           "no_result": false,
           "raw_points": 998.0
         },
         {
-          "pilot_id": "07ae967b-6f81-4c7b-88b2-5e856f280d6e",
+          "pilot_id": "d3f5ccae-4c21-4539-a28e-1aa63b231c27",
           "position": 8,
           "no_result": false,
           "raw_points": 998.0
@@ -2467,25 +2467,25 @@
           "raw_points": 787.0
         },
         {
-          "pilot_id": "a288f556-298d-4ab2-b04e-f59493e9f85f",
-          "position": 37,
-          "no_result": false,
-          "raw_points": 785.0
-        },
-        {
           "pilot_id": "ee16593f-b35e-4fb8-adf4-7f8bc0a563c1",
           "position": 37,
           "no_result": false,
           "raw_points": 785.0
         },
         {
-          "pilot_id": "6163731d-1052-4948-a4c5-18bb651efbfb",
+          "pilot_id": "a288f556-298d-4ab2-b04e-f59493e9f85f",
+          "position": 37,
+          "no_result": false,
+          "raw_points": 785.0
+        },
+        {
+          "pilot_id": "e1b7aa7f-8845-4d07-8269-d61474e50c0c",
           "position": 39,
           "no_result": false,
           "raw_points": 782.0
         },
         {
-          "pilot_id": "e1b7aa7f-8845-4d07-8269-d61474e50c0c",
+          "pilot_id": "6163731d-1052-4948-a4c5-18bb651efbfb",
           "position": 39,
           "no_result": false,
           "raw_points": 782.0
@@ -2527,13 +2527,13 @@
           "raw_points": 744.0
         },
         {
-          "pilot_id": "37037bb2-183e-4a99-bb8f-25cec02fceab",
+          "pilot_id": "11238be5-2328-408a-b8cc-005376a24739",
           "position": 47,
           "no_result": false,
           "raw_points": 732.0
         },
         {
-          "pilot_id": "11238be5-2328-408a-b8cc-005376a24739",
+          "pilot_id": "37037bb2-183e-4a99-bb8f-25cec02fceab",
           "position": 47,
           "no_result": false,
           "raw_points": 732.0
@@ -2887,6 +2887,12 @@
           "raw_points": 501.0
         },
         {
+          "pilot_id": "ab31d7d2-1452-456a-85ca-2f0462b08085",
+          "position": null,
+          "no_result": true,
+          "raw_points": 501.0
+        },
+        {
           "pilot_id": "4cf925aa-ccde-4e03-9910-5ac1185ed376",
           "position": null,
           "no_result": true,
@@ -2912,12 +2918,6 @@
         },
         {
           "pilot_id": "1101c6ca-7ef5-449f-8031-c713c8c62270",
-          "position": null,
-          "no_result": true,
-          "raw_points": 501.0
-        },
-        {
-          "pilot_id": "c350ddd5-51c0-46ba-ab8c-f80eb2f6d29f",
           "position": null,
           "no_result": true,
           "raw_points": 501.0
@@ -3019,7 +3019,7 @@
           "raw_points": 501.0
         },
         {
-          "pilot_id": "ab31d7d2-1452-456a-85ca-2f0462b08085",
+          "pilot_id": "c350ddd5-51c0-46ba-ab8c-f80eb2f6d29f",
           "position": null,
           "no_result": true,
           "raw_points": 501.0
@@ -3363,7 +3363,7 @@
       ]
     },
     {
-      "task_id": "364507e7-008b-4c6f-8735-e38c1b593ed4",
+      "task_id": "5b73a67a-c60e-47eb-8c04-96c93be4d612",
       "task_number": 4,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -4480,7 +4480,7 @@
       ]
     },
     {
-      "task_id": "a7b2d832-d454-473a-9e68-f7df1bd1b867",
+      "task_id": "43521142-a116-4893-8ba9-7424f8bf35af",
       "task_number": 5,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -5597,7 +5597,7 @@
       ]
     },
     {
-      "task_id": "86f72cd6-1013-4365-bf91-288e985cf000",
+      "task_id": "4a19ad07-4376-44ef-a06b-d44940e584f3",
       "task_number": 6,
       "task_type": "Hesitation Waltz",
       "results": [
