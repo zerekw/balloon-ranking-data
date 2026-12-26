@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "0c7c55e8-21ca-4f42-adc2-4e666a8f2bf6",
+      "task_id": "921e2bc5-264d-4df0-9420-8c5c9f4610cf",
       "task_number": 1,
       "task_type": "Fly In",
       "results": [
@@ -229,7 +229,7 @@
       ]
     },
     {
-      "task_id": "99748221-93bb-47c0-89ab-caa1002df5e1",
+      "task_id": "834a7b20-19b1-4e98-98b5-3f13240fd1df",
       "task_number": 2,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -446,7 +446,7 @@
       ]
     },
     {
-      "task_id": "bc230758-6782-40a8-8c33-04cbb4ea6af0",
+      "task_id": "c3f412dc-0898-4dfb-832d-ac666749d0f3",
       "task_number": 3,
       "task_type": "Fly On",
       "results": [
@@ -663,7 +663,7 @@
       ]
     },
     {
-      "task_id": "b9a1b593-41f1-4d8f-be72-4e7493b14645",
+      "task_id": "d9f3d4d7-3959-4c74-b56b-95320355afdf",
       "task_number": 4,
       "task_type": "Land Run",
       "results": [
@@ -880,7 +880,7 @@
       ]
     },
     {
-      "task_id": "088be19b-b850-4018-85bf-0ef90ed7ead7",
+      "task_id": "98d6914f-1995-4867-8154-070bb2e75b5c",
       "task_number": 5,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -1097,7 +1097,7 @@
       ]
     },
     {
-      "task_id": "617d8159-bf7e-48ec-bd9c-9bcc46953f07",
+      "task_id": "e93f709d-4b3e-4eb4-a45b-181aadec711c",
       "task_number": 6,
       "task_type": "Calculated Rate of Approach Task",
       "results": [
@@ -1314,7 +1314,7 @@
       ]
     },
     {
-      "task_id": "bb16ed97-9214-49d1-ac5f-5f7c7b81960d",
+      "task_id": "e989c61e-ded0-424f-8fb7-85c287125be0",
       "task_number": 7,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1531,7 +1531,7 @@
       ]
     },
     {
-      "task_id": "cb351a75-cdd4-4e1d-b639-3107ab01567a",
+      "task_id": "947668a0-3ebf-4c27-ae2c-6eead3b80431",
       "task_number": 8,
       "task_type": "Fly On",
       "results": [
@@ -1748,7 +1748,7 @@
       ]
     },
     {
-      "task_id": "512e9e3e-0106-4d32-8f35-22e8da3429a1",
+      "task_id": "b6818df0-dcc6-4083-9d1e-9eafedecfcc8",
       "task_number": 9,
       "task_type": "3D Shape Task",
       "results": [
@@ -1965,7 +1965,7 @@
       ]
     },
     {
-      "task_id": "d427c8fd-52d5-4ba2-b602-587eb6f62ae1",
+      "task_id": "97d71009-5e44-41d6-981a-a394e774c17d",
       "task_number": 10,
       "task_type": "Fly In",
       "results": [
@@ -2182,7 +2182,7 @@
       ]
     },
     {
-      "task_id": "ba2198d9-863a-4b11-95ee-f1e422b30398",
+      "task_id": "a1f0ecf3-9455-44ad-9fbe-69eac31eb819",
       "task_number": 11,
       "task_type": "Fly On",
       "results": [
@@ -2379,6 +2379,12 @@
           "raw_points": 235.0
         },
         {
+          "pilot_id": "67d40915-e723-4d1c-90f2-0ea8588318b9",
+          "position": null,
+          "no_result": true,
+          "raw_points": 0.0
+        },
+        {
           "pilot_id": "716fca9b-eda0-463a-a1d8-8be78446c619",
           "position": null,
           "no_result": true,
@@ -2389,17 +2395,11 @@
           "position": null,
           "no_result": true,
           "raw_points": 44.0
-        },
-        {
-          "pilot_id": "67d40915-e723-4d1c-90f2-0ea8588318b9",
-          "position": null,
-          "no_result": true,
-          "raw_points": 0.0
         }
       ]
     },
     {
-      "task_id": "d6d1c223-59e3-4c10-8b49-2ea2f19b41e2",
+      "task_id": "7ff46006-ed0f-45e2-9a4a-fab81d237d6c",
       "task_number": 12,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2616,7 +2616,7 @@
       ]
     },
     {
-      "task_id": "394c2cdd-0753-43d2-83c5-3b5006c36539",
+      "task_id": "d0ef77c2-c1ca-4fdf-8b2f-8d32e43786c7",
       "task_number": 13,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2833,7 +2833,7 @@
       ]
     },
     {
-      "task_id": "7019b0e6-a068-4a7b-9c22-426d51790577",
+      "task_id": "74074aa5-7492-455a-a832-b1895758fb94",
       "task_number": 14,
       "task_type": "Fly On",
       "results": [
