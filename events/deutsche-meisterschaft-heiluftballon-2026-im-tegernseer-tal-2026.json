@@ -8,11 +8,11 @@
   "location": "Rottach-Egern, Germany",
   "source": "watchmefly",
   "source_event_id": "deutsche2026",
-  "sof": 1549.9802602571112,
+  "sof": 1549.980260255631,
   "included": true,
   "tasks": [
     {
-      "task_id": "6a87ab7f-c3b6-4ff5-b695-4213a9dbd931",
+      "task_id": "7092ee2e-d4ed-44a5-8476-111cf1dcda45",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "task_id": "5051cc95-5af7-4602-a97a-c79439f26dfe",
+      "task_id": "6b301b7f-d290-4f27-8fe8-3684479a107d",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -218,7 +218,7 @@
       ]
     },
     {
-      "task_id": "83db1c67-c9b2-4708-bc7e-cc1c0b6ad103",
+      "task_id": "bf0c2c28-0146-4470-a2ca-23b7bab6c356",
       "task_number": 3,
       "task_type": "3D Shape Task",
       "results": [
@@ -321,7 +321,7 @@
       ]
     },
     {
-      "task_id": "e95aeb8d-1bcf-42f2-810a-e1bd355c8275",
+      "task_id": "7478af5c-c520-4afe-8073-6a56606e0602",
       "task_number": 4,
       "task_type": "Fly On",
       "results": [
@@ -424,7 +424,7 @@
       ]
     },
     {
-      "task_id": "113a2145-08c7-4e1f-8870-170d5327f173",
+      "task_id": "659358b7-b589-4838-8ab2-a2df78ed8de5",
       "task_number": 5,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -527,7 +527,7 @@
       ]
     },
     {
-      "task_id": "a866eb1f-e841-469c-b8da-10d783901e7e",
+      "task_id": "e7ca253e-dfa9-45de-b12e-209567fd53de",
       "task_number": 6,
       "task_type": "Fly On",
       "results": [
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "task_id": "73dee424-d0ad-430c-a6be-7efa16a40c4c",
+      "task_id": "3da303a9-29f8-427b-8996-2161da010072",
       "task_number": 7,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -733,7 +733,7 @@
       ]
     },
     {
-      "task_id": "43fb798f-34c6-43ce-850c-a6390a7ab6e8",
+      "task_id": "6f2a3424-1125-4c15-bbbc-6024e83b5f96",
       "task_number": 8,
       "task_type": "Fly In",
       "results": [
@@ -836,7 +836,7 @@
       ]
     },
     {
-      "task_id": "45d54e3a-c8af-40f5-bab0-fa82c3619f5d",
+      "task_id": "46ba75e7-b6bf-4102-b8d6-fa6bc3f59a03",
       "task_number": 9,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -939,7 +939,7 @@
       ]
     },
     {
-      "task_id": "70837a14-e36c-4149-8bca-8b58b27919c3",
+      "task_id": "e5267ddd-7861-4748-b32a-33fb032a1c8f",
       "task_number": 10,
       "task_type": "Minimum Distance",
       "results": [
@@ -1042,7 +1042,7 @@
       ]
     },
     {
-      "task_id": "e2086274-dc00-48b2-ac0a-59c2b0ce18e4",
+      "task_id": "c5370ecb-f48c-4391-93d5-4941d8c0a9cf",
       "task_number": 11,
       "task_type": "3D Shape Task",
       "results": [
@@ -1145,7 +1145,7 @@
       ]
     },
     {
-      "task_id": "ecc246b5-f4ad-4fc5-bdfa-de850a054275",
+      "task_id": "4d0a97fe-c166-4d38-9cd0-4e932d482bfb",
       "task_number": 12,
       "task_type": "Fly On",
       "results": [
@@ -1248,7 +1248,7 @@
       ]
     },
     {
-      "task_id": "942241df-994a-40b3-b3f8-e3a7bdd9d675",
+      "task_id": "3849e4af-a1d9-49ec-bc2c-1faebb41eb04",
       "task_number": 13,
       "task_type": "Fly In",
       "results": [
@@ -1351,7 +1351,7 @@
       ]
     },
     {
-      "task_id": "a458084a-62d8-4dc3-8726-671d985b9109",
+      "task_id": "e8ee46f8-f536-48e2-8934-06a747e69b4c",
       "task_number": 14,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -1454,7 +1454,7 @@
       ]
     },
     {
-      "task_id": "e6ab6911-9ba1-4f39-bbc8-7b1fb943e6f7",
+      "task_id": "97b904c6-5983-4c07-8ce8-255d97088592",
       "task_number": 15,
       "task_type": "Land Run",
       "results": [
@@ -1557,7 +1557,7 @@
       ]
     },
     {
-      "task_id": "675b1cf2-2f85-429b-adfe-c38031c829c4",
+      "task_id": "d086a206-2551-4129-9f7c-9809bbbc63d9",
       "task_number": 16,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -1660,7 +1660,7 @@
       ]
     },
     {
-      "task_id": "05742198-e10a-482f-99d5-36d5afd3475f",
+      "task_id": "c917770e-4e24-4772-9cb6-e9babec8aad4",
       "task_number": 17,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1763,7 +1763,7 @@
       ]
     },
     {
-      "task_id": "d64b1494-297a-4190-a450-89825f705cf9",
+      "task_id": "ed3a9590-e3b1-47c4-9c6b-78758056818e",
       "task_number": 18,
       "task_type": "Fly On",
       "results": [
@@ -1866,7 +1866,7 @@
       ]
     },
     {
-      "task_id": "8692a8ef-bfbb-4df8-8baa-5194175ccf44",
+      "task_id": "72bbdcad-6a1d-42dd-83cd-87da72d77671",
       "task_number": 19,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -1969,7 +1969,7 @@
       ]
     },
     {
-      "task_id": "4d2822cb-da6e-48e1-bb05-ee502349955d",
+      "task_id": "a16e1448-fefb-4081-b6a5-f941d4b2153f",
       "task_number": 20,
       "task_type": "Angle",
       "results": [
