@@ -8,11 +8,11 @@
   "location": "Leszno, Poland",
   "source": "watchmefly",
   "source_event_id": "leszno2025",
-  "sof": 1532.2647410159793,
+  "sof": 1532.2647410168129,
   "included": true,
   "tasks": [
     {
-      "task_id": "f29eaaea-8e93-41c4-89e0-2db869720cb0",
+      "task_id": "14eee816-442d-45b7-9b10-6a4ce3877eb3",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -151,7 +151,7 @@
       ]
     },
     {
-      "task_id": "ce3e50b8-42ef-4c31-a47b-5e8db50992d2",
+      "task_id": "10a9ef0b-a85e-495a-a1e1-3212873c209c",
       "task_number": 2,
       "task_type": "Calculated Rate of Approach Task",
       "results": [
@@ -290,7 +290,7 @@
       ]
     },
     {
-      "task_id": "3c374ae4-cbbc-46e5-af0c-01329a04d148",
+      "task_id": "d28fc7c5-58b9-412d-9aa2-85c48602d52c",
       "task_number": 3,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -429,7 +429,7 @@
       ]
     },
     {
-      "task_id": "4772f540-a90d-4f80-ab39-af09bde9f5c8",
+      "task_id": "2f07adaf-5ac5-409b-aa7f-1a20d41f380e",
       "task_number": 4,
       "task_type": "Fly On",
       "results": [
@@ -568,7 +568,7 @@
       ]
     },
     {
-      "task_id": "941e3c2a-d75d-437a-8cd6-dac43c8be3a4",
+      "task_id": "02fc51cd-136b-4b01-babe-453f03149106",
       "task_number": 5,
       "task_type": "Fly In",
       "results": [
@@ -707,7 +707,7 @@
       ]
     },
     {
-      "task_id": "1ea4c925-8ab0-4b4a-b705-491576eb3507",
+      "task_id": "3ccf2df7-f467-45d6-9759-5616466009ce",
       "task_number": 6,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -846,7 +846,7 @@
       ]
     },
     {
-      "task_id": "d1972ec5-353c-4782-8f07-3874aac01fde",
+      "task_id": "de4425b0-cfaf-485c-a26a-0108df009011",
       "task_number": 7,
       "task_type": "Maximum Distance Double Drop",
       "results": [
@@ -985,7 +985,7 @@
       ]
     },
     {
-      "task_id": "1f7c041c-b667-4e56-8bd1-92a537f3f29f",
+      "task_id": "1c96b2d5-680f-46ac-b1e0-71ca884d6073",
       "task_number": 8,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -1124,7 +1124,7 @@
       ]
     },
     {
-      "task_id": "7b1c7747-3d6f-46e2-9f57-ca12754f8f3e",
+      "task_id": "618f4f95-8e30-4a19-bb68-336a40bc850f",
       "task_number": 9,
       "task_type": "3D Shape Task",
       "results": [
@@ -1263,7 +1263,7 @@
       ]
     },
     {
-      "task_id": "a6c6395a-a6a3-4a2e-be8e-e70a76f3d219",
+      "task_id": "4930ea23-b9e7-4fd4-b616-3bff1fcb69e0",
       "task_number": 10,
       "task_type": "Elbow",
       "results": [
@@ -1402,7 +1402,7 @@
       ]
     },
     {
-      "task_id": "32e87132-35f8-4e72-8218-a97392f907a5",
+      "task_id": "94f11040-7fff-4fbc-b9c7-e376c89526de",
       "task_number": 11,
       "task_type": "Hare and Hounds",
       "results": [
@@ -1541,7 +1541,7 @@
       ]
     },
     {
-      "task_id": "96c1b223-5472-48cf-90b2-e947aa4606ec",
+      "task_id": "dff9731c-3a4a-46b5-96b7-8294d721c049",
       "task_number": 12,
       "task_type": "Fly On",
       "results": [
@@ -1680,7 +1680,7 @@
       ]
     },
     {
-      "task_id": "c8ab297a-0890-4f3d-a639-c56e6b522127",
+      "task_id": "e8f4f5fb-1328-4756-834a-cdaf96b96be5",
       "task_number": 13,
       "task_type": "Watership Down",
       "results": [
@@ -1819,7 +1819,7 @@
       ]
     },
     {
-      "task_id": "186ab7de-b618-453e-85b5-c52ca509b3f5",
+      "task_id": "233a9941-b38f-4265-a6bb-460c6d530d66",
       "task_number": 14,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -1958,7 +1958,7 @@
       ]
     },
     {
-      "task_id": "0c9905a1-3e32-4c73-93cf-516b27dd0db1",
+      "task_id": "831576fb-3082-4757-b8e2-e9552f9c0c60",
       "task_number": 15,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -2097,7 +2097,7 @@
       ]
     },
     {
-      "task_id": "de4694a4-71c2-4945-9f3f-69e7311113ef",
+      "task_id": "e45bdc6f-e40d-4a27-8913-ad2612417d58",
       "task_number": 16,
       "task_type": "Maximum Distance Double Drop",
       "results": [

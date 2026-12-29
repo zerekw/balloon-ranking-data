@@ -8,11 +8,11 @@
   "location": "Serristori Airfield, Italy",
   "source": "watchmefly",
   "source_event_id": "italy2025",
-  "sof": 1513.9923398542683,
+  "sof": 1513.9923398555416,
   "included": true,
   "tasks": [
     {
-      "task_id": "514d3b14-ad99-440a-9ee0-f139cd00e6ca",
+      "task_id": "6a775a85-6547-431c-91d5-4c976a7f712e",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "task_id": "a15ced27-21fd-4998-a6c3-1e341ba6c1b7",
+      "task_id": "122b8044-5d2c-4b1a-9f70-97019f470207",
       "task_number": 2,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "task_id": "e29a19c2-6705-40bc-af2f-b4e04c1c45f7",
+      "task_id": "bc73e69c-4956-4ae4-98a3-d993b8321be8",
       "task_number": 3,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -249,7 +249,7 @@
       ]
     },
     {
-      "task_id": "ac1209c9-06c1-486f-801e-1b2f6dac1cab",
+      "task_id": "0cbac481-703f-4f8c-99ff-440f18a6b156",
       "task_number": 4,
       "task_type": "Maximum Distance Double Drop",
       "results": [
@@ -328,7 +328,7 @@
       ]
     },
     {
-      "task_id": "400fbaeb-a9ff-4eba-8497-f8fb8cff481c",
+      "task_id": "edb21d53-f69a-4f40-9cfc-d821c05baa91",
       "task_number": 5,
       "task_type": "Race to an Area",
       "results": [
@@ -407,7 +407,7 @@
       ]
     },
     {
-      "task_id": "27c0b2f5-f45c-4348-ba99-d7578e1828f7",
+      "task_id": "bee68657-e28f-4485-8d6a-2b8a322d74dd",
       "task_number": 6,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -486,7 +486,7 @@
       ]
     },
     {
-      "task_id": "d3334821-1e81-4699-bb62-679be476bdb7",
+      "task_id": "6237242c-b732-4411-8884-75ca875f312c",
       "task_number": 7,
       "task_type": "Fly On",
       "results": [
@@ -565,7 +565,7 @@
       ]
     },
     {
-      "task_id": "a654e2ec-dc03-4cc9-9e13-593381597234",
+      "task_id": "ae9f1ab5-f295-4782-85d2-2c65cf04922e",
       "task_number": 8,
       "task_type": "Altitude Profile Task",
       "results": [
@@ -644,7 +644,7 @@
       ]
     },
     {
-      "task_id": "9bc8fa95-2008-4be9-80fb-b821aa83c8e0",
+      "task_id": "0aefeaa6-4e00-4aa1-b777-a1027bb1cd59",
       "task_number": 9,
       "task_type": "Calculated Rate of Approach Task",
       "results": [
@@ -723,7 +723,7 @@
       ]
     },
     {
-      "task_id": "e1eced2b-c2b6-4ea0-a56b-dd1985090a5a",
+      "task_id": "701d0c06-1fa4-47b5-baf3-bd27b01b2920",
       "task_number": 10,
       "task_type": "Fly On",
       "results": [
@@ -802,7 +802,7 @@
       ]
     },
     {
-      "task_id": "6b505a3e-f26a-4bc4-be04-adcdb61858ba",
+      "task_id": "13a2740a-0a08-4ed2-aa01-1a34c7554ca5",
       "task_number": 11,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -881,7 +881,7 @@
       ]
     },
     {
-      "task_id": "d3949c21-9be9-4048-9034-63e91a4ba433",
+      "task_id": "49f4b439-d7e0-44cb-a09a-d6ab449471fe",
       "task_number": 12,
       "task_type": "Race to an Area",
       "results": [
@@ -960,7 +960,7 @@
       ]
     },
     {
-      "task_id": "dfdf9b25-b978-452f-9f67-fc4b9cf52987",
+      "task_id": "64e0a4c3-c3b8-41e3-8847-26a83900afd6",
       "task_number": 13,
       "task_type": "Maximum Distance Time",
       "results": [
@@ -1039,7 +1039,7 @@
       ]
     },
     {
-      "task_id": "a02f5262-19b5-4517-860b-51d1b3ca1ed7",
+      "task_id": "15424914-9d7f-42c8-87d4-8e5b8fcbc9b7",
       "task_number": 14,
       "task_type": "Gordon Bennett Memorial",
       "results": [
@@ -1118,7 +1118,7 @@
       ]
     },
     {
-      "task_id": "a59150c8-83ec-459a-b4f9-fdc799f4f0cb",
+      "task_id": "7f498599-2c1d-4d02-90dc-ca8aafcb9192",
       "task_number": 15,
       "task_type": "Fly On",
       "results": [
@@ -1197,7 +1197,7 @@
       ]
     },
     {
-      "task_id": "e2251476-be31-4feb-8a9b-40df2d1766eb",
+      "task_id": "cc5cd47f-183c-4edf-b053-299e5ca59cd4",
       "task_number": 16,
       "task_type": "Elbow",
       "results": [
@@ -1276,7 +1276,7 @@
       ]
     },
     {
-      "task_id": "1f8b8e50-f3c0-464f-af1f-6c0324a6cf81",
+      "task_id": "4bf432b7-0649-4864-bb1c-76dd0a050364",
       "task_number": 17,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -1355,7 +1355,7 @@
       ]
     },
     {
-      "task_id": "38525bbb-4741-49de-a433-09b2f5ed1751",
+      "task_id": "0f154e1f-a473-417b-8c75-1d86efd4df1b",
       "task_number": 18,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1434,7 +1434,7 @@
       ]
     },
     {
-      "task_id": "950855f0-c1fc-435b-b20d-9798db1f072b",
+      "task_id": "a978de97-58f7-4d6d-9085-7b2af75690ed",
       "task_number": 19,
       "task_type": "Calculated Rate of Approach Task",
       "results": [
@@ -1513,7 +1513,7 @@
       ]
     },
     {
-      "task_id": "3d7698f2-6156-4004-9b26-39ebbc36c89c",
+      "task_id": "103f41ff-24ba-456f-b335-3c42ed10394f",
       "task_number": 20,
       "task_type": "Fly On",
       "results": [
@@ -1592,7 +1592,7 @@
       ]
     },
     {
-      "task_id": "ccf9405e-41bd-4ac6-83e2-642bc9e67333",
+      "task_id": "47e48116-23dd-4082-9f9e-71f13c5ad5ca",
       "task_number": 21,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -1671,7 +1671,7 @@
       ]
     },
     {
-      "task_id": "838de807-182b-4c2e-802f-f36ab17c0f4f",
+      "task_id": "95b1f6e6-3aed-402e-b0ea-711d9fccf60f",
       "task_number": 22,
       "task_type": "Minimum Distance",
       "results": [
@@ -1750,7 +1750,7 @@
       ]
     },
     {
-      "task_id": "7d39ad0c-43f3-4ece-9545-28a3f128ca39",
+      "task_id": "2fcb90ae-5b4d-4456-815d-ad6fceb6638e",
       "task_number": 23,
       "task_type": "Fly In",
       "results": [
@@ -1829,7 +1829,7 @@
       ]
     },
     {
-      "task_id": "d36298b2-0b48-428a-a65f-a6c7e781ccbd",
+      "task_id": "778b9568-ece5-47a2-ad55-f66db5830007",
       "task_number": 24,
       "task_type": "Maximum Distance Double Drop",
       "results": [
@@ -1908,7 +1908,7 @@
       ]
     },
     {
-      "task_id": "120f6789-5e1d-4a22-9ba2-34224fb5db0f",
+      "task_id": "f3ca595f-30ba-4703-8a3f-c1095876e5e5",
       "task_number": 25,
       "task_type": "Minimum Distance Double Drop",
       "results": [
@@ -1987,7 +1987,7 @@
       ]
     },
     {
-      "task_id": "bef59c59-f051-4c2b-aba9-897a6256812d",
+      "task_id": "3508151a-eea2-4d51-abda-c1860c79f126",
       "task_number": 26,
       "task_type": "Fly In",
       "results": [
@@ -2066,7 +2066,7 @@
       ]
     },
     {
-      "task_id": "19ed45f7-f6bd-4dcf-8e3f-3b9f430d3630",
+      "task_id": "0678de3b-c05b-49c8-82b5-dd61388a6a01",
       "task_number": 27,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -2145,7 +2145,7 @@
       ]
     },
     {
-      "task_id": "d9d3ee03-2d9d-427f-addc-fe64e77d625b",
+      "task_id": "4b645a7f-1fd9-4e2c-9f83-4e7eb338a01b",
       "task_number": 28,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -2224,7 +2224,7 @@
       ]
     },
     {
-      "task_id": "ee215da5-cd25-4cc2-9d9f-34ed29497d5a",
+      "task_id": "1900f2c9-38d4-4879-bf70-0db97936056c",
       "task_number": 29,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -2303,7 +2303,7 @@
       ]
     },
     {
-      "task_id": "63078755-1d22-4a40-93ad-ef0d0c7a29fb",
+      "task_id": "d73a0882-ca4b-43b4-bd5b-92de6ffa9862",
       "task_number": 30,
       "task_type": "Hesitation Waltz",
       "results": [
@@ -2382,7 +2382,7 @@
       ]
     },
     {
-      "task_id": "782229b5-64c5-4741-a569-686fbd7e30d9",
+      "task_id": "6db913c6-32f0-4c27-a435-ca08cb7fdb79",
       "task_number": 31,
       "task_type": "3D Shape Task",
       "results": [
@@ -2461,7 +2461,7 @@
       ]
     },
     {
-      "task_id": "43d23a44-af86-4d79-91d6-872767f6ca0b",
+      "task_id": "0400f996-95b4-4fab-9242-bddb4d26f565",
       "task_number": 32,
       "task_type": "Fly On",
       "results": [
