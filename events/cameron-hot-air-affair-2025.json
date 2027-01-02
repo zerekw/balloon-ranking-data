@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "ff138811-8e97-438c-9eb1-636ff318c752",
+      "task_id": "ba994463-d5a6-4848-99fc-dea90bd569b9",
       "task_number": 1,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -247,7 +247,7 @@
       ]
     },
     {
-      "task_id": "89ee6f21-667d-46d6-b9a8-4c01faf81641",
+      "task_id": "68117dde-b142-4c45-b635-eaf83ac9531c",
       "task_number": 2,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -482,7 +482,7 @@
       ]
     },
     {
-      "task_id": "f408a55a-aead-43ae-a916-1889d2d19e9d",
+      "task_id": "c9897dfa-6163-4fe3-9e59-664a7ef1608d",
       "task_number": 3,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -717,7 +717,7 @@
       ]
     },
     {
-      "task_id": "f0de35f2-4627-4123-9ed7-ef886258fc26",
+      "task_id": "b7767234-4953-48dc-95b6-2506c2b3ca59",
       "task_number": 4,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -952,7 +952,7 @@
       ]
     },
     {
-      "task_id": "cd3e2d02-f806-4166-b177-0c4116f16ebe",
+      "task_id": "1de2d944-e286-4a7d-bf18-fa6651f6b514",
       "task_number": 5,
       "task_type": "Judge Declared Goal",
       "results": [
@@ -1057,6 +1057,12 @@
           "position": 38,
           "no_result": false,
           "raw_points": null
+        },
+        {
+          "pilot_id": "923ad58f-70bb-42da-bf4c-7e94674f9062",
+          "position": null,
+          "no_result": true,
+          "raw_points": 394.0
         },
         {
           "pilot_id": "a56d693b-0ea7-4ebd-a318-076e71e91a34",
@@ -1174,12 +1180,6 @@
         },
         {
           "pilot_id": "fd0406df-2492-4d8b-9f5f-3b9f740646fc",
-          "position": null,
-          "no_result": true,
-          "raw_points": 394.0
-        },
-        {
-          "pilot_id": "923ad58f-70bb-42da-bf4c-7e94674f9062",
           "position": null,
           "no_result": true,
           "raw_points": 394.0

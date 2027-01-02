@@ -12,7 +12,7 @@
   "included": true,
   "tasks": [
     {
-      "task_id": "1995742d-1317-42bc-8c0a-0ee3c4d04036",
+      "task_id": "be0fb818-5942-4e21-a338-a10e97e0fe25",
       "task_number": 1,
       "task_type": "Pilot Declared Goal",
       "results": [
@@ -199,7 +199,7 @@
       ]
     },
     {
-      "task_id": "bc0caffa-ea73-4d97-96bb-229ad994eb52",
+      "task_id": "a14540e2-5509-4b0a-91d2-12cd7c3b95ea",
       "task_number": 2,
       "task_type": "Fly On",
       "results": [
@@ -360,6 +360,12 @@
           "raw_points": 167.0
         },
         {
+          "pilot_id": "1c744b83-bda6-42f0-9da7-6a50e3350692",
+          "position": null,
+          "no_result": true,
+          "raw_points": 83.0
+        },
+        {
           "pilot_id": "6cbff00f-4f0a-4d3e-b8f2-317b1fdf91ae",
           "position": null,
           "no_result": true,
@@ -376,17 +382,11 @@
           "position": null,
           "no_result": true,
           "raw_points": 83.0
-        },
-        {
-          "pilot_id": "1c744b83-bda6-42f0-9da7-6a50e3350692",
-          "position": null,
-          "no_result": true,
-          "raw_points": 83.0
         }
       ]
     },
     {
-      "task_id": "f54a8c88-212c-46ce-9450-d0028baee1a3",
+      "task_id": "7c2d54d9-f7ac-4fbd-b288-c3ae6f7080e2",
       "task_number": 3,
       "task_type": "Fly In",
       "results": [
@@ -573,7 +573,7 @@
       ]
     },
     {
-      "task_id": "d5606301-e827-469b-8d38-ba030429d6df",
+      "task_id": "0db745f5-425c-437f-858b-5595a028feb4",
       "task_number": 4,
       "task_type": "Fly On",
       "results": [
